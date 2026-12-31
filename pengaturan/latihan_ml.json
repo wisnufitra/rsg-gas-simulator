@@ -1,0 +1,15 @@
+{
+  "catatan": "Ukuran wajar untuk belajar ML: 6 run x 8 tahun dengan parameter bawaan.",
+  "jalankan": {
+    "jumlah_run": 6,
+    "tahun": 8.0,
+    "kebijakan": "mixed",
+    "porsi_rtf": 0.75,
+    "seed": 1,
+    "pekerja_cpu": "otomatis",
+    "simpan_tiap_jam": 8,
+    "transien_maks": 40,
+    "run_id_awal": 0
+  },
+  "parameter": {}
+}

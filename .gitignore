@@ -1,0 +1,10 @@
+# lingkungan dan keluaran di laptop masing-masing
+.venv/
+__pycache__/
+*.pyc
+hasil_simulasi/
+
+# pengaturan pribadi tidak ikut terunggah; hanya contoh
+pengaturan/*
+!pengaturan/contoh.json
+!pengaturan/latihan_ml.json

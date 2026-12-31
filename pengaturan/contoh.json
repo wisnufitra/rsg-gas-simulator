@@ -1,0 +1,18 @@
+{
+  "catatan": "Contoh kecil. Angka parameter di sini hanya peragaan, bukan data lapangan.",
+  "jalankan": {
+    "jumlah_run": 2,
+    "tahun": 2.0,
+    "kebijakan": "rtf",
+    "porsi_rtf": 0.75,
+    "seed": 1,
+    "pekerja_cpu": "otomatis",
+    "simpan_tiap_jam": 8,
+    "transien_maks": 40,
+    "run_id_awal": 0
+  },
+  "parameter": {
+    "life_seal": "x0.8",
+    "shut_days": [4, 8]
+  }
+}
